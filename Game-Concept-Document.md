@@ -10,7 +10,7 @@ For this alternate controls project, our team is creating a controller that allo
 ### NEED X STATEMENT HERE THAT COMPARES TO OTHER GAMES AND A CATCHY SLOGAN
 
 # Game Features  
-Our Alt+Ctrl feature is a rigid airplane wing worn across the shoulders. This wing utilizes an MPU 6050 gyroscope and Arduino Uno to capture the players physical movements and translate them to movements on the digital airplane. 
+Our Alt+Ctrl feature is a rigid airplane wing worn across the shoulders. This wing utilizes an MPU 6050 gyroscope and Arduino Uno to capture the players physical movements and translate them to movements on the digital airplane. The main game mechanic is the collection of objects which allows you to proceed to the next level. 
  
 # Game Objective  
 Main Objective: Collect as many rings as possible before the timer runs out.  
@@ -20,7 +20,8 @@ Player's Role: The player wears a mostly rigid wing pack across their shoulders 
 # Player Experience  
 Think back to when you were younger and would spread your arms and pretend to navigate a plane through the air, deftly avoiding obstacles to achieve your goal. With this flight game, we are striving to recreate the fun and freedom experienced in childhood imagination with a video game that brings childhood play to life.  
 
-The game begins in a child's room where the objects in the room provide obstacles to collecting rings and force the player to master the controls to achieve a high score. As the player increases their skills, they unlock new levels that reflect the progression from childhood to adulthood. *A single level is all that is expected to be completed for this prototype thought further levels have be considered.   
+The game begins in a child's room where the objects in the room provide obstacles to collecting rings and force the player to master the controls to achieve a high score. As the player increases their skills, they unlock new levels that reflect the progression from childhood to adulthood. Additionally, each level has an object inside the collection rings that exemplifies some aspect regarding the stage of growth the level represents. *A single level is all that is expected to be completed for this prototype thought further levels have be considered.   
+![image](https://github.com/CSG-3613/alt-ctrl-team-1/assets/106645400/75d41a02-31fd-4b7f-bdab-c73d7c47800e)
 
 
 # Game Team  
