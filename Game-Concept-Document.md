@@ -1,15 +1,16 @@
 # Game Overview  
 Title: Winged Wanderers  
 Platform:  PC  
-Genre: Flight Simulation and Collection    
+Genre: Flight and Collection    
 Rating: Everyone  
-Target Market: Those interested in movement based games, alternate controls, flight simulation, and collection games.  
+Target Market: Those interested in movement based games, alternate controls, flight, and collection games.  
 
 For this alternate controls project, our team is creating a controller that allows the player to manipulate an airplane by moving their bodies as though they are the plane. We hope to recreate the motion and joy of pretending to fly that we experienced as kids running around the room with our arms gleefully outstretched. 
 
 ### NEED X STATEMENT HERE THAT COMPARES TO OTHER GAMES AND A CATCHY SLOGAN
 
 # Game Features  
+Our Alt+Ctrl feature is a rigid airplane wing worn across the shoulders. This wing utilizes an MPU 6050 gyroscope and Arduino Uno to capture the players physical movements and translate them to movements on the digital airplane. 
  
 # Game Objective  
 Main Objective: Collect as many rings as possible before the timer runs out.  
@@ -17,10 +18,10 @@ Main Objective: Collect as many rings as possible before the timer runs out.
 Player's Role: The player wears a mostly rigid wing pack across their shoulders and flies a plane by changing the pitch and roll of the physical wings which changes the pitch and roll of the plane in the game.   
  
 # Player Experience  
-Think back to when you were younger and would spread your arms and pretend to navigate a plane through the air, deftly avoiding obstacles to achieve your goal. With this flight simulation, we are striving to recreate the fun and freedom experienced in childhood imagination with a video game that brings childhood play to life.  
+Think back to when you were younger and would spread your arms and pretend to navigate a plane through the air, deftly avoiding obstacles to achieve your goal. With this flight game, we are striving to recreate the fun and freedom experienced in childhood imagination with a video game that brings childhood play to life.  
 
 The game begins in a child's room where the objects in the room provide obstacles to collecting rings and force the player to master the controls to achieve a high score. As the player increases their skills, they unlock new levels that reflect the progression from childhood to adulthood. *A single level is all that is expected to be completed for this prototype thought further levels have be considered.   
 
 
 # Game Team  
-Bridget Kurr: research and identification of electrical components required, alternate control physical design concepts, asset collection, level design, game design.
+Bridget Kurr - research and identification of electrical components required, alternate control physical design concepts, asset collection, level design, game design.
