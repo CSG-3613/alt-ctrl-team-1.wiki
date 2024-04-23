@@ -3,7 +3,7 @@ Title: Winged Wonders
 Platform:  PC  
 Genre: Flight and Collection    
 Rating: Everyone  
-Target Market: Those interested in movement based games, alternate controls, flight, and collection games.  
+Target Market: Those interested in movement based games, alternate controls, flight, and collection games. It's intuitive controls and simplified flight mechanics make it accessible to a wide variety of players looking for a casual yet exciting experience. 
 
 For this alternate controls project, our team is creating a controller that allows the player to manipulate an airplane by moving their bodies as though they are the plane. We hope to recreate the motion and joy of pretending to fly that we experienced as kids running around the room with our arms gleefully outstretched. 
 
