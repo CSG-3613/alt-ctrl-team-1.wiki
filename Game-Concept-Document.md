@@ -7,15 +7,15 @@ Target Market: Those interested in movement based games, alternate controls, fli
 
 For this alternate controls project, our team is creating a controller that allows the player to manipulate an airplane by moving their bodies as though they are the plane. We hope to recreate the motion and joy of pretending to fly that we experienced as kids running around the room with our arms gleefully outstretched. 
 
-Winged Wonders is similar to Super Mario 64, the Banjo-Kazooie series, and Donkey Kong 64 in that players collect items in order to unlock new areas and levels. We hope to emulate the mix of exploration, controls mastery, and puzzle-solving in these games which encourages players to thoroughly explore each level to find all the required items. Spread your wings with imaginary flight but real control!
+Winged Wonders is similar to Super Mario 64, the Banjo-Kazooie series, and Donkey Kong 64 in that players collect items in order to unlock new areas and levels. Using flight, we hope to emulate the mix of exploration, controls mastery, and puzzle-solving in these games which encourages players to thoroughly explore each level to find all the required items. Spread your wings with imaginary flight but real control!
 
 # Game Features  
-Our Alt+Ctrl feature is a rigid airplane wing worn across the shoulders. This wing utilizes an MPU 6050 gyroscope and Arduino Uno to capture the players physical movements and translate them to movements on the digital airplane. The main game mechanic is the collection of objects which allows you to advance to the next level. 
+Our Alt+Ctrl feature is a rigid airplane wing worn across the shoulders. This wing will utilize an MPU 6050 gyroscope and Arduino Uno to capture the players physical movements and translate them to movements on the digital airplane. The main game mechanic is the collection of objects which allows you to advance to the next level. 
  
 # Game Objective  
 Main Objective: Collect as many rings as possible before the timer runs out.  
   
-Player's Role: The player wears a mostly rigid wing pack across their shoulders and flies a plane by changing the pitch and roll of the physical wings which changes the pitch and roll of the plane in the game.   
+Player's Role: The player wears a mostly rigid wing pack across their shoulders and flies a plane by changing the pitch and roll of the physical wing which changes the pitch and roll of the plane in the game.   
  
 # Player Experience  
 Think back to when you were young and would spread your arms and pretend to fly through the air, deftly avoiding obstacles to achieve your goal. With this flight game, we are striving to recreate the fun and freedom experienced in childhood imagination with a video game that brings childhood play to life.  
