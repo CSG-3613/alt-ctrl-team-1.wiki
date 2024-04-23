@@ -25,6 +25,6 @@ The game begins in a child's room where the objects in the room provide obstacle
 
 
 # Game Team  
-Bridget Kurr - research and identification of electrical components required, alternate control physical design concepts, asset collection, level design, game design.
+Bridget Kurr - research and identification of electronic components required, alternate control physical design concepts, asset collection, level design, game design.
 Malia Aurigemma - physical prototype designer and builder  
 Heather Catli - physical prototype designer and builder
